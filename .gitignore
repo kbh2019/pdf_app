@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pdf
+!example.html
+.DS_Store
+coverage/
+npm-debug.log*
+.idea/
+.vscode/
+dist/
+tmp/
+*.log

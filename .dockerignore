@@ -1,0 +1,11 @@
+node_modules
+.git
+.gitignore
+.env
+.env.*
+*.md
+*.pdf
+test
+.eslintrc.cjs
+.DS_Store
+npm-debug.log*

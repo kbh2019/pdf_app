@@ -1,26 +1,38 @@
 {
   "name": "html-to-pdf-service",
-  "version": "1.0.0",
-  "description": "A microservice that converts HTML snippets to PDF using Puppeteer",
+  "version": "1.1.0",
+  "description": "Authenticated HTTP service that converts HTML strings to PDF with Puppeteer",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/*.test.js",
+    "lint": "eslint .",
+    "audit": "npm audit --omit=dev"
   },
-  "keywords": ["pdf", "html", "converter", "microservice", "puppeteer"],
-  "author": "",
+  "keywords": [
+    "pdf",
+    "html",
+    "puppeteer",
+    "express"
+  ],
+  "author": "Kris Hubbard",
   "license": "MIT",
-  "dependencies": {
-    "express": "^4.18.2",
-    "puppeteer": "^22.0.0",
-    "cors": "^2.8.5",
-    "helmet": "^7.1.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.2"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kbh2019/pdf_app.git"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.2",
+    "helmet": "^7.2.0",
+    "puppeteer": "^25.10.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "nodemon": "^3.0.2"
   }
 }
